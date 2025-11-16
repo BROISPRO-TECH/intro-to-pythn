@@ -1,0 +1,5 @@
+print("My name is Mohammed Ayan")
+print("I am learning Python programming.")
+print("My hobby is to play football.")
+print("I am from India.")
+print("I love to watch movies and read books.")
